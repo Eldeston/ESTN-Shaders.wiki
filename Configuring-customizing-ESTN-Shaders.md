@@ -1,7 +1,7 @@
    One of **ESTN's great ability** is to change the entire looks of it just by editing the global preset files within the shader. This allows **configuration and customization** of ESTN to whatever you could possibly make with the only limit being the available variables you can edit and your **creativity**.
 
 # Info
-There are only 2 files available for you to easily edit. But all files have their own specific and unique purposes. Here are some intel about the files:
+   There are only 2 files available for you to easily edit. But all files have their own specific and unique purposes. Here are some intel about the files:
 
 * `functionLib.glsl` - The main global function definitions or the function library. Contains data for executing specific instructions for things like water noise. Do not mess with it.
 
@@ -11,14 +11,58 @@ There are only 2 files available for you to easily edit. But all files have thei
 
 * `convertWin10.fr` - A special file made to convert certain glsl variables to hlsl. Do not mess with it as it may cause the shader to lose compatibility with Win10.
 
-All of these files are available in the `gl_assets` folder in both glsl(mobile) and hlsl(Win10) folders.
+   All of these files are available in the `gl_assets` folder in both glsl(mobile) and hlsl(Win10) folders.
 
 # Editing
-If you know some basic C++ knowledge, I'm sure it is easy for you to understand. But this is also made for people with no knowledge of C++ as well and the code should be relatively easy to understand.
+   If you know some basic C++ knowledge, I'm sure it is easy for you to understand. But this is also made for people with no knowledge of C++ as well and the code should be relatively easy to understand.
 
-## 1. Requirements
+## Requirements
 * **Text editor** - There should be one already in your computer, otherwise you may need to download one. In this case get [notepad++](https://notepad-plus-plus.org/), it supports syntax highlighting which will really help you in editing. On android, get [QuickEdit](https://play.google.com/store/apps/details?id=com.rhmsoft.edit&hl=en_US&gl=US), it's similar to notepad++. On iOS, you may need to edit the file in another device then import it to your iOS device.
 
 * **File explorer** - All except iOS should have one already, like I said, you will have to edit the file in another device then import it to your iOS device.
 
 * **Minecraft Bedrock 1.16.0+** - Make sure your version does not have the **Render Dragon engine** by checking the version patch notes otherwise the shader pack will not work. *Console versions will not work*.
+
+## Customizing
+   First off, lemme teach you some basics things about the elements in the files you will edit and how to edit them to customize ESTN.
+
+* **Togglable features** - These togglable features are recognized by their capitalized feature name and having `#define` before it which looks like this:
+
+```glsl
+// Animation settings, turn it off if it's laggy
+#define PLANT_WAVES
+#define WATER_WAVES
+```
+
+   Each togglable feature has their own function and purpose. You can disable/toggle these features by adding `//` before `#define` like this:
+
+```glsl
+// Animation settings, turn it off if it's laggy
+#define PLANT_WAVES
+// #define WATER_WAVES // Disabled
+```
+
+   Here we just disabled the water animation just by adding `//`. Now the water won't animate because it is disabled. Certain features however cannot be toggled and can only by changed by 0 and 1 like this one:
+
+```glsl
+// Noise type, switch to 0 for cheap noise, and 1 for the laggy voronoi
+#define NOISE_T 1 // DO NOT DISABLE BY "//"
+```
+
+* **Variables** - These variables are distinguishable between togglable features since those use capital letters only. Here you can edit either in floats, integers, vec3(for colors) and vec4(for colors and transparency) and they look like this:
+
+```glsl
+// Increase if you want it more squarish, set it to 1 to make it more roundish
+#define sunPow 3
+// Sun size
+#define sizeSun 18.0
+
+// Default light color (The values here are low because adding color tint to lights looks weird, but you can change it)
+#define lightCol vec3(0.15, 0.1, 0.05)
+
+// Change sky color here
+#define d_color vec4(0.21, 0.7, 1., 1.0) // Day
+#define n_color vec4(0.0, 0.1, 0.2, 1.0) // Night
+#define s_color vec4(0.375, 0.125, 0.75, 1.0) // Sun set / rise
+```
+* **Precision settings** - 
