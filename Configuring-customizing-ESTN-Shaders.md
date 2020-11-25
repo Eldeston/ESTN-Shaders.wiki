@@ -65,4 +65,20 @@
 #define n_color vec4(0.0, 0.1, 0.2, 1.0) // Night
 #define s_color vec4(0.375, 0.125, 0.75, 1.0) // Sun set / rise
 ```
-* **Precision settings** - 
+* **Precision qualifiers** - These qualifiers are recognized with the characters `h`, `m`, and `l` at the beginning of the variable type and they look like this:
+```glsl
+// Global precision variables
+// Anything that affects performance goes here
+// Default to high
+uniform hfloat TOTAL_REAL_WORLD_TIME;
+hfloat rainA, nightA, dayA, unLit, Value;
+
+// Varying variable precisions
+#define COLORP mvec4
+#define CALPHAP mfloat
+
+// Position precision
+#define POS3P hvec3
+#define POS2P hvec2
+```
+   These variables are used to change the precision of specific variables that causes certain bugs. I recommend to not mess with this unless you encountered a bug related to precision, you may need some support from our community-studio on [Discord](https://discord.gg/nfcKFeP) when dealing with such problems.
