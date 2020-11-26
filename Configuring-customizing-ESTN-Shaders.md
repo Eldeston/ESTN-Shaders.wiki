@@ -114,7 +114,7 @@ hfloat rainA, nightA, dayA, unLit, Value;
    After extracting the file, head to `shaders/glsl(or hlsl if you're on Win10)/gl_assets` in ESTN's folder. There, you should find the files that I mentioned earlier in this page.
 
 ##### Step 3
-   Begin customizing ESTN to your likings. Remember the files you should edit and use for customization.
+   Begin customizing ESTN to your likings. Remember the files you should edit and use for customization and the elements used in these files.
 
 ##### Step 4
    Save the file and launch Minecraft, make sure ESTN is already selected as top priority in your resource pack settings. Otherwise, you will encounter certain bugs.
