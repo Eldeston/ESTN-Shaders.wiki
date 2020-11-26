@@ -16,15 +16,17 @@
 # Editing
    If you know some basic C++ knowledge, I'm sure it is easy for you to understand. But this is also made for people with no knowledge of C++ as well and the code should be relatively easy to understand.
 
-## Requirements
+### Requirements
 * **Text editor** - There should be one already in your computer, otherwise you may need to download one. In this case get [notepad++](https://notepad-plus-plus.org/), it supports syntax highlighting which will really help you in editing. On android, get [QuickEdit](https://play.google.com/store/apps/details?id=com.rhmsoft.edit&hl=en_US&gl=US), it's similar to notepad++. On iOS, you may need to edit the file in another device then import it to your iOS device.
 
 * **File explorer** - All except iOS should have one already, like I said, you will have to edit the file in another device then import it to your iOS device.
 
 * **Minecraft Bedrock 1.16.0+** - Make sure your version does not have the **Render Dragon engine** by checking the version patch notes otherwise the shader pack will not work. *Console versions will not work*.
 
-## Customizing
+### Customizing
    First off, lemme teach you some basic things about the elements in the files you will edit and how to edit them to customize ESTN.
+
+***
 
 * **Togglable features** - These togglable features are recognized by their capitalized feature name and having `#define` before it which looks like this:
 
@@ -49,6 +51,8 @@
 #define NOISE_T 1 // DO NOT DISABLE BY "//"
 ```
 
+***
+
 * **Variables** - These variables are distinguishable between togglable features since those use capital letters only. Here you can edit either floats, integers, vec3(for colors) and vec4(for colors and transparency) and they look like this:
 
 ```glsl
@@ -67,17 +71,19 @@
 ```
    All have their basic functions for storing data for color, brightness, transperency etc. Now I will explain each variable type:
 
-   `integers` - They are data used to store integers(whole numbers). Used for powers/exponents.
+   * `integers` - They are data used to store integers(whole numbers). Used for powers/exponents.
 
-   `floats` - They are data used to store decimal values. They are recognized by their decimal points. Usually used for multiplying values and brightness.
+   * `floats` - They are data used to store decimal values. They are recognized by their decimal points. Usually used for multiplying values and brightness.
 
-   `vec3` - They are data used to store 3 float values. They are recognized with their name and their values enclosed within a parentheses. Usually used for color values in rgb(red, green, blue).
+   * `vec3` - They are data used to store 3 float values. They are recognized with their name and their values enclosed within a parentheses. Usually used for color values in rgb(red, green, blue).
 
-   `vec4` - They are data used to store 4 float values. Similar to `vec3` but with an added value. Used for color values and for transparency values in rgba(red, green, blue, alpha).
+   * `vec4` - They are data used to store 4 float values. Similar to `vec3` but with an added value. Used for color values and for transparency values in rgba(red, green, blue, alpha).
 
    Variables like `float` ,`vec3` or `vec4`  are ranged and clamped to `0.0` and `1.0`. I suggest to not go over 1.0 in `vec3` or `vec4` variables. If you want to input color variables in in the `255.0` range(the standard rgb limit in paint apps), just divide like so by `255.0`:
 ```glsl
 vec3(122.0/255.0, 254.0/255.0, 50.0/255.0)```
+
+***
 
 * **Precision qualifiers** - These qualifiers are recognized with the characters `h`, `m`, and `l` at the first letter before the variable type and they look like this:
 ```glsl
