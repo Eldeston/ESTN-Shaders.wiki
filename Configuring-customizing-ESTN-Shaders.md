@@ -119,5 +119,5 @@ hfloat rainA, nightA, dayA, unLit, Value;
 ##### Step 4
    Save the file and launch Minecraft, make sure ESTN is already selected as top priority in your resource pack settings. Otherwise, you will encounter certain bugs.
 
-### Troublshooting
-   If you seem to see nothing in the game after editing, please recheck your edited code and see if you inputted your values correctly. I recommend to troubleshoot this problem with our support in our [Discord server](https://discord.gg/nfcKFeP).
+### Troubleshooting
+   If you seem to see nothing in the game after editing, please recheck your edited code and see if you inputted your values correctly. I recommend to troubleshoot this problem with our support in our [Discord studio-community server](https://discord.gg/nfcKFeP).
