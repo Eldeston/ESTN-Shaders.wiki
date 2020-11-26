@@ -65,7 +65,13 @@
 #define n_color vec4(0.0, 0.1, 0.2, 1.0) // Night
 #define s_color vec4(0.375, 0.125, 0.75, 1.0) // Sun set / rise
 ```
-* **Precision qualifiers** - These qualifiers are recognized with the characters `h`, `m`, and `l` at the beginning of the variable type and they look like this:
+   All have their basic functions of storing data for color, brightness, transperency etc. Now I will explain each variable type:
+
+   * **Integers** - They are data used to store integers(whole numbers). Used for powers/exponents.
+
+   * **Floats** - They are data used to store decimal values. They are recognized by their decimal points. Usually used for multiplying values and brightness.
+
+* **Precision qualifiers** - These qualifiers are recognized with the characters `h`, `m`, and `l` at the first letter before the variable type and they look like this:
 ```glsl
 // Global precision variables
 // Anything that affects performance goes here
