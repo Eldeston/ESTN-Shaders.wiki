@@ -81,7 +81,8 @@
 
    Variables like `float` ,`vec3` or `vec4`  are ranged and clamped to `0.0` and `1.0`. I suggest to not go over 1.0 in `vec3` or `vec4` variables. If you want to input color variables in in the `255.0` range(the standard rgb limit in paint apps), just divide like so by `255.0`:
 ```glsl
-vec3(122.0/255.0, 254.0/255.0, 50.0/255.0)```
+vec3(122.0/255.0, 254.0/255.0, 50.0/255.0)
+```
 
 ***
 
