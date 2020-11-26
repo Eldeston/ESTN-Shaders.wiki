@@ -24,7 +24,7 @@
 * **Minecraft Bedrock 1.16.0+** - Make sure your version does not have the **Render Dragon engine** by checking the version patch notes otherwise the shader pack will not work. *Console versions will not work*.
 
 ## Customizing
-   First off, lemme teach you some basics things about the elements in the files you will edit and how to edit them to customize ESTN.
+   First off, lemme teach you some basic things about the elements in the files you will edit and how to edit them to customize ESTN.
 
 * **Togglable features** - These togglable features are recognized by their capitalized feature name and having `#define` before it which looks like this:
 
@@ -49,7 +49,7 @@
 #define NOISE_T 1 // DO NOT DISABLE BY "//"
 ```
 
-* **Variables** - These variables are distinguishable between togglable features since those use capital letters only. Here you can edit either in floats, integers, vec3(for colors) and vec4(for colors and transparency) and they look like this:
+* **Variables** - These variables are distinguishable between togglable features since those use capital letters only. Here you can edit either floats, integers, vec3(for colors) and vec4(for colors and transparency) and they look like this:
 
 ```glsl
 // Increase if you want it more squarish, set it to 1 to make it more roundish
@@ -65,7 +65,7 @@
 #define n_color vec4(0.0, 0.1, 0.2, 1.0) // Night
 #define s_color vec4(0.375, 0.125, 0.75, 1.0) // Sun set / rise
 ```
-   All have their basic functions of storing data for color, brightness, transperency etc. Now I will explain each variable type:
+   All have their basic functions for storing data for color, brightness, transperency etc. Now I will explain each variable type:
 
    `integers` - They are data used to store integers(whole numbers). Used for powers/exponents.
 
@@ -74,6 +74,10 @@
    `vec3` - They are data used to store 3 float values. They are recognized with their name and their values enclosed within a parentheses. Usually used for color values in rgb(red, green, blue).
 
    `vec4` - They are data used to store 4 float values. Similar to `vec3` but with an added value. Used for color values and for transparency values in rgba(red, green, blue, alpha).
+
+   Variables like `float` ,`vec3` or `vec4`  are ranged and clamped to `0.0` and `1.0`. I suggest to not go over 1.0 in `vec3` or `vec4` variables. If you want to input color variables in in the `255.0` range(the standard rgb limit in paint apps), just divide like so by `255.0`:
+```glsl
+vec3(122.0/255.0, 254.0/255.0, 50.0/255.0)```
 
 * **Precision qualifiers** - These qualifiers are recognized with the characters `h`, `m`, and `l` at the first letter before the variable type and they look like this:
 ```glsl
