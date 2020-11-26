@@ -23,7 +23,7 @@
 
 * **Minecraft Bedrock 1.16.0+** - Make sure your version does not have the **Render Dragon engine** by checking the version patch notes otherwise the shader pack will not work. *Console versions will not work*.
 
-### Customizing
+### Basics
    First off, lemme teach you some basic things about the elements in the files you will edit and how to edit them to customize ESTN.
 
 ***
@@ -103,3 +103,21 @@ hfloat rainA, nightA, dayA, unLit, Value;
 #define POS2P hvec2
 ```
    These variables are used to change the precision of specific variables that causes certain bugs. I recommend to not mess with this unless you encountered a bug related to precision, you may need some support from our community-studio on [Discord](https://discord.gg/nfcKFeP) when dealing with such problems.
+
+### Customizing
+   Now we will learn how customizing ESTN is done, assuming you have read the previous topics I discussed.
+
+##### Step 1
+   First, download ESTN and open it with Minecraft Bedrock or extract the file by first renaming it to .zip then extracting it to your resource pack folder. Depending on your device and your folder's location, it should be located in `com.mojang/games/resourcepacks`.
+
+##### Step 2
+   After extracting the file, head to `shaders/glsl(or hlsl if you're on Win10)/gl_assets` in ESTN's folder. There, you should find the files that I mentioned earlier in this page.
+
+##### Step 3
+   Begin customizing ESTN to your likings. Remember the files you should edit and use for customization.
+
+##### Step 4
+   Save the file and launch Minecraft, make sure ESTN is already selected as top priority in your resource pack settings. Otherwise, you will encounter certain bugs.
+
+### Troublshooting
+   If you seem to see nothing in the game after editing, please recheck your edited code and see if you inputted your values correctly. I recommend to troubleshoot this problem with our support in our [Discord server](https://discord.gg/nfcKFeP).
