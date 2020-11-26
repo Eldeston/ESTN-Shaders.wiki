@@ -71,13 +71,13 @@
 ```
    All have their basic functions for storing data for color, brightness, transperency etc. Now I will explain each variable type:
 
-   * `integers` - They are data used to store integers(whole numbers). Used for powers/exponents.
+   `integers` - They are data used to store integers(whole numbers). Used for powers/exponents.
 
-   * `floats` - They are data used to store decimal values. They are recognized by their decimal points. Usually used for multiplying values and brightness.
+   `floats` - They are data used to store decimal values. They are recognized by their decimal points. Usually used for multiplying values and brightness.
 
-   * `vec3` - They are data used to store 3 float values. They are recognized with their name and their values enclosed within a parentheses. Usually used for color values in rgb(red, green, blue).
+   `vec3` - They are data used to store 3 float values. They are recognized with their name and their values enclosed within a parentheses. Usually used for color values in rgb(red, green, blue).
 
-   * `vec4` - They are data used to store 4 float values. Similar to `vec3` but with an added value. Used for color values and for transparency values in rgba(red, green, blue, alpha).
+   `vec4` - They are data used to store 4 float values. Similar to `vec3` but with an added value. Used for color values and for transparency values in rgba(red, green, blue, alpha).
 
    Variables like `float` ,`vec3` or `vec4`  are ranged and clamped to `0.0` and `1.0`. I suggest to not go over 1.0 in `vec3` or `vec4` variables. If you want to input color variables in in the `255.0` range(the standard rgb limit in paint apps), just divide like so by `255.0`:
 ```glsl
