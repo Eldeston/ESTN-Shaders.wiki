@@ -14,7 +14,7 @@
    All of these files are available in the `gl_assets` folder in both glsl(mobile) and hlsl(Win10) folders.
 
 # Editing
-   If you know some basic C++ knowledge, I'm sure it is easy for you to understand. But this is also made for people with no knowledge of C++ as well and the code should be relatively easy to understand.
+   If you know some basic C++ or GLSL knowledge, I'm sure it is easy for you to understand. But this is also made for people with no knowledge of C++ as well and the code should be relatively easy to understand. It is strongly recommended to learn [C++](http://www.cplusplus.com/) or [GLSL](https://thebookofshaders.com/).
 
 ### Requirements
 * **Text editor** - There should be one already in your computer, otherwise you may need to download one. In this case get [notepad++](https://notepad-plus-plus.org/), it supports syntax highlighting which will really help you in editing. On android, get [QuickEdit](https://play.google.com/store/apps/details?id=com.rhmsoft.edit&hl=en_US&gl=US), it's similar to notepad++. On iOS, you may need to edit the file in another device then import it to your iOS device.
