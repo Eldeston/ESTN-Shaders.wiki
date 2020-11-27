@@ -105,7 +105,7 @@ hfloat rainA, nightA, dayA, unLit, Value;
    These variables are used to change the precision of specific variables that causes certain bugs. I recommend to not mess with this unless you encountered a bug related to precision, you may need some support from our community-studio on [Discord](https://discord.gg/nfcKFeP) when dealing with such problems.
 
 ### Customizing
-   Now we will learn how customizing ESTN is done, assuming you have read the previous topics I discussed.
+   Now we will learn how customizing ESTN is done in 4 steps, assuming you have read the previous topics I discussed. If you haven't, please read them all.
 
 ##### Step 1
    First, download ESTN and open it with Minecraft Bedrock or extract the file by first renaming it to .zip then extracting it to your resource pack folder. Depending on your device and your folder's location, it should be located in `com.mojang/games/resourcepacks`.
