@@ -5,48 +5,48 @@ Welcome to the **ESTN-Shaders wiki**! Here I will record the the current and pre
 * [Preset library](https://github.com/Eldeston/ESTN-Shaders/wiki/Preset-library)
 
 # Roadmap
-   Here is the list of all the versions recorded ever since the vreation of ESTN Shaders. Unfortunately, some of the versions are not available due to that in the past ESTN was copied off from ANOTHER shader, these versions are called the **Unlicensed Builds**(or Utk.io releases). These versions have no proper record about their features. Some versions have their own licenses which is not official yet and some with verified licenses, these versions are called the **Unlicensed Builds** and **Licensed Builds**. Today's versions no longer use codes from other shaders as it uses it's own code ever since the overhaul, these versions are called the **Overhaul Builds**.
-| Feature                                            | Version                        | Subfeature                    | Status |
-|:---------------------------------------------------|:------------------------------:|:-----------------------------:|-------:|
-| **Unlicensed Builds** (Old Utk.io Releases)        |                                |                               | N/A    |
-| (not recorded)                                     |0.0.0 (Alpha 0)                 |                               | N/A    |
-| (not recorded)                                     |0.0.1 (Beta 0)                  |                               | N/A    |
-| (not recorded)                                     |0.1.0 (Beta 1)                  |                               | N/A    |
-| (not recorded)                                     |0.2.0 (Beta 2)                  |                               | N/A    |
-| (not recorded)                                     |0.3.0 (Beta 3)                  |                               | N/A    |
-| (not recorded)                                     |0.4.0 (Beta 4)                  |                               | N/A    |
-| **Unlicensed Builds**                              |                                |                               | N/A    |
-| (not recorded)                                     |0.5.0 (Beta 5)                  |                               | N/A    |
-| (not recorded)                                     |0.6.0 (Beta 6)                  |                               | N/A    |
-| (not recorded)                                     |0.7.0 (Beta 7)                  |                               | N/A    |
-| (not recorded)                                     |0.8.0 (Beta 8)                  |                               | N/A    |
-| (not recorded)                                     |0.8.5 (Beta 8)                  |                               | N/A    |
-| **Licensed Builds**                                |                                |                               | N/A    |
-| (not recorded)                                     |0.8.7 (Beta 9)                  |                               | N/A    |
-| (not recorded)                                     |0.9.0 (Beta 9)                  |                               | N/A    |
-| (not recorded)                                     |0.9.5 (1st McpeDL Release)      |                               | N/A    |
-| (not recorded)                                     |1.0.2 (2nd McpeDL Release)      |                               | N/A    |
-| (not recorded)                                     |1.1.5 (Beta 10)                 |                               | N/A    |
-| (not recorded)                                     |1.2.4 (Beta 10)                 |                               | N/A    |
-| (not recorded)                                     |1.2.6 (Beta 10)                 |                               | N/A    |
-| (not recorded)                                     |1.2.8 (Beta 10)                 |                               | N/A    |
-| (not recorded)                                     |1.3.0 (3rd McpeDL Release)      |                               | N/A    |
-| **Overhaul Builds**                                |                                |                               | N/A    |
-| (not recorded)                                     |1.3.2 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.4.0 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.4.2 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.4.5 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.4.6 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.4.7 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.4.75 (Beta 11)                |                               | N/A    |
-| (not recorded)                                     |1.4.8 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.4.9 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.4.95 (Beta 11)                |                               | N/A    |
-| (not recorded)                                     |1.4.98 (Beta 11)                |                               | N/A    |
-| (not recorded)                                     |1.5.2 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.5.6 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.5.8 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.5.9 (Beta 11)                 |                               | N/A    |
-| (not recorded)                                     |1.6.0 (4th McpeDL Release)      |                               | N/A    |
-| (not recorded)                                     |1.6.2 (5th McpeDL Release)      |                               | N/A    |
-| (not recorded)                                     |1.6.3 (Github Edition)          |                               | N/A    |
+   Here is the list of all the versions recorded ever since the creation of ESTN Shaders. Unfortunately, some of the versions are not available due to that in the past it was copied off from **ANOTHER** shader, these versions are called the **Unlicensed Builds**(or Utk.io releases). These versions have no proper record about their features. Some versions have their own licenses which is not official yet and some with verified licenses, these versions are called the **Unlicensed Builds** and **Licensed Builds**. Today's versions no longer use codes from other shaders as it uses it's own code ever since the overhaul, these versions are called the **Overhaul Builds**.
+| Main Feature                                       | Version                        | Subfeature/Ohter changes         | Status |
+|:---------------------------------------------------|:------------------------------:|:--------------------------------:|-------:|
+| **Unlicensed Builds** (Old Utk.io Releases)        |                                |                                  | N/A    |
+| (not recorded)                                     |0.0.0 (Alpha 0)                 |                                  | N/A    |
+| (not recorded)                                     |0.0.1 (Beta 0)                  |                                  | N/A    |
+| (not recorded)                                     |0.1.0 (Beta 1)                  |                                  | N/A    |
+| (not recorded)                                     |0.2.0 (Beta 2)                  |                                  | N/A    |
+| (not recorded)                                     |0.3.0 (Beta 3)                  |                                  | N/A    |
+| (not recorded)                                     |0.4.0 (Beta 4)                  |                                  | N/A    |
+| **Unlicensed Builds**                              |                                |                                  | N/A    |
+| (not recorded)                                     |0.5.0 (Beta 5)                  |                                  | N/A    |
+| (not recorded)                                     |0.6.0 (Beta 6)                  |                                  | N/A    |
+| (not recorded)                                     |0.7.0 (Beta 7)                  |                                  | N/A    |
+| (not recorded)                                     |0.8.0 (Beta 8)                  |                                  | N/A    |
+| (not recorded)                                     |0.8.5 (Beta 8)                  |                                  | N/A    |
+| **Licensed Builds**                                |                                |                                  | N/A    |
+| (not recorded)                                     |0.8.7 (Beta 9)                  |                                  | N/A    |
+| (not recorded)                                     |0.9.0 (Beta 9)                  |                                  | N/A    |
+| (not recorded)                                     |0.9.5 (1st McpeDL Release)      |                                  | N/A    |
+| (not recorded)                                     |1.0.2 (2nd McpeDL Release)      |                                  | N/A    |
+| (not recorded)                                     |1.1.5 (Beta 10)                 |                                  | N/A    |
+| (not recorded)                                     |1.2.4 (Beta 10)                 |                                  | N/A    |
+| (not recorded)                                     |1.2.6 (Beta 10)                 |                                  | N/A    |
+| (not recorded)                                     |1.2.8 (Beta 10)                 |                                  | N/A    |
+| (not recorded)                                     |1.3.0 (3rd McpeDL Release)      |                                  | N/A    |
+| **Overhaul Builds**                                |                                |                                  | N/A    |
+| (not recorded)                                     |1.3.2 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.4.0 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.4.2 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.4.5 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.4.6 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.4.7 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.4.75 (Beta 11)                |                                  | N/A    |
+| (not recorded)                                     |1.4.8 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.4.9 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.4.95 (Beta 11)                |                                  | N/A    |
+| (not recorded)                                     |1.4.98 (Beta 11)                |                                  | N/A    |
+| (not recorded)                                     |1.5.2 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.5.6 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.5.8 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.5.9 (Beta 11)                 |                                  | N/A    |
+| (not recorded)                                     |1.6.0 (4th McpeDL Release)      |                                  | N/A    |
+| (not recorded)                                     |1.6.2 (5th McpeDL Release)      |                                  | N/A    |
+| (not recorded)                                     |1.6.3 (Github Edition)          |                                  | N/A    |
