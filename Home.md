@@ -6,7 +6,8 @@ Welcome to the **ESTN-Shaders wiki**! Here I will record the the current and pre
 
 # Roadmap
    Here is the list of all the versions recorded ever since the beginning of ESTN Shaders. Unfortunately, some of the versions are not available due to that in the past ESTN was copied off from ANOTHER shader, these versions are called the **Unlicensed Builds**. These versions have no proper record about their features. Some versions has their own verified licenses which is strictly needed, these versions are called the **Licensed Builds**. Todays version however no longer uses codes from another shader as it uses it's own code ever since the overhaul, these versions are called the **Overhaul Builds**.
-| Feature                  | Version       | Subfeature                    | status |
+| Feature                  | Version       | Subfeature                    | Status |
 |:-------------------------|:-------------:|:-----------------------------:|-------:|
 | **Unlicensed Builds**    |               |                               | N/A    |
-| (not recorded)           |0.0.0 (Beta 0) |                               |        |
+| (not recorded)           |0.0.0 (Beta 0) |                               | N/A    |
+| (not recorded)           |0.1.0 (Beta 1) |                               | N/A    |
