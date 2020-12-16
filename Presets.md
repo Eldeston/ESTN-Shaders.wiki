@@ -5,8 +5,8 @@
 
    Assuming you've read the configurating and customizing page, you must first recognize all the variables available in the new format then compare it to the old preset file that you want to use. Then replace the values of the new values of the new format with the old values according to their corresponding name which most of the variables keep the same name or by the obvious purpose by reading the commented lines.
 ```glsl
-const float saturation = 1.3; // Old format
+const float saturation = 1.3; // Old format from the old .h file
 
-#define saturation 1.3 // New format
+#define saturation 1.3 // New format from the new .fr file
 ```
    If you see no corresponding variable, then ignore the variable then proceed on the next ones. Old variables that are removed in the new version may have been removed completely or moved to the other configurable files like `globalPrecision.glsl`.
