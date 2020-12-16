@@ -7,6 +7,6 @@
 ```glsl
 const float saturation = 1.3; // Old format
 
-#define saturation 1.3 // New format```
-
+#define saturation 1.3 // New format
+```
    If you see no corresponding variable, then ignore the variable then proceed on the next ones. Old variables that are removed in the new version may have been removed completely or moved to the other configurable files like `globalPrecision.glsl`.
