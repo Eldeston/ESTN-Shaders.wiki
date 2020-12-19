@@ -10,3 +10,14 @@ const float saturation = 1.3; // Old format from the old .h file
 #define saturation 1.3 // New format from the new .fr file
 ```
    If you see no corresponding variable, then ignore the variable then proceed on the next ones. Old variables that are removed in the new version may have been removed completely or moved to the other configurable files like `globalPrecision.glsl`.
+
+# Studio community presets
+   A list of some the Studios community's presets! All updated to the latest versions.
+
+* [KeK's XTR Preset v2 by @keky](https://cdn.discordapp.com/attachments/669878123139170304/789827707356971048/presetdefinitions.fr)
+
+* [BareBones Preset v5 by @keky](https://cdn.discordapp.com/attachments/669878123139170304/789828267082383370/presetdefinitions.fr)
+
+* [Bland Vanilla Preset by @isaacM](https://cdn.discordapp.com/attachments/669878123139170304/789828680700002324/presetdefinitions.fr)
+
+* [Doc's Custom Preset by @The Doctor](https://cdn.discordapp.com/attachments/669878123139170304/789829036946882600/presetdefinitions.fr)
