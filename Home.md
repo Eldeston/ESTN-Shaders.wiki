@@ -4,7 +4,7 @@ Welcome to the **ESTN-Shaders wiki**! Here I will record the the current and pre
 * [Configuring/customizing ESTN](https://github.com/Eldeston/ESTN-Shaders/wiki/Configuring-and-customizing-ESTN-Shaders)
 * [Preset library](https://github.com/Eldeston/ESTN-Shaders/wiki/Preset-library)
 
-# Roadmap
+# Version History
    Here is the list of all the versions recorded ever since the creation of ESTN Shaders. Unfortunately, some of the versions are not available due to that in the past it was copied off from **ANOTHER** shader, these versions are called the **Unlicensed Builds**(or Utk.io releases). These versions have no proper record about their features. Some versions have their own licenses which is not official yet and some with verified licenses, these versions are called the **Unlicensed Builds** and **Licensed Builds**. Today's versions no longer use codes from other shaders as it uses it's own code ever since the overhaul, these versions are called the **Overhaul Builds**.
 | Main Feature                                           | Version                        | Subfeature/Other changes         | Status   |
 |:-------------------------------------------------------|:------------------------------:|:--------------------------------:|---------:|
@@ -14,7 +14,7 @@ Welcome to the **ESTN-Shaders wiki**! Here I will record the the current and pre
 | (not recorded)                                         |0.1.0 (Beta 1)                  |                                  | Archived |
 | (not recorded)                                         |0.2.0 (Beta 2)                  |                                  | Archived |
 | Re-released in the Beta Program of FlameRender Studios |0.3.0 (Beta 3)                  |                                  | Archived |
-| (not recorded)                                         |0.4.0 (Beta 4)                  |                                  | Archived |
+| Overhauled the tonemap functions                       |0.4.0 (Beta 4)                  |                                  | Archived |
 | **Unlicensed Builds**                                  |                                |                                  | Archived |
 | (not recorded)                                         |0.5.0 (Beta 5)                  |                                  | Archived |
 | (not recorded)                                         |0.6.0 (Beta 6)                  |                                  | Archived |
