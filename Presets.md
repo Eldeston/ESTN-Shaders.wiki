@@ -14,22 +14,18 @@ const float saturation = 1.3; // Old format from the old .h file
 # Studio community presets
    A list of some the Studios community's presets! All updated to the latest versions.
 
-* [KeK's XTR Preset v2 by @keky](https://cdn.discordapp.com/attachments/669878123139170304/789827707356971048/presetdefinitions.fr)
-
+## [KeK's XTR Preset v2 by @keky](https://cdn.discordapp.com/attachments/669878123139170304/789827707356971048/presetdefinitions.fr)
 ![XTR1](https://media.discordapp.net/attachments/605894042353401867/789832379795374100/XTR1.png)
 ![XTR2](https://media.discordapp.net/attachments/605894042353401867/789832382290722816/XTR3.png)
 ![XTR3](https://media.discordapp.net/attachments/605894042353401867/789832379249459230/XTR2.png)
 
-* [BareBones Preset v5 by @keky](https://cdn.discordapp.com/attachments/669878123139170304/789828267082383370/presetdefinitions.fr)
-
+## [BareBones Preset v5 by @keky](https://cdn.discordapp.com/attachments/669878123139170304/789828267082383370/presetdefinitions.fr)
 ![BB1](https://media.discordapp.net/attachments/605894042353401867/789832385742372874/BB2.png)
 ![BB2](https://media.discordapp.net/attachments/605894042353401867/789832385034321950/BB1.png)
 
-* [Bland Vanilla Preset by @isaacM](https://cdn.discordapp.com/attachments/669878123139170304/789828680700002324/presetdefinitions.fr)
-
+## [Bland Vanilla Preset by @isaacM](https://cdn.discordapp.com/attachments/669878123139170304/789828680700002324/presetdefinitions.fr)
 ![BV1](https://media.discordapp.net/attachments/605894042353401867/789832373441003560/BV1.png)
 
-* [Doc's Custom Preset by @The Doctor](https://cdn.discordapp.com/attachments/669878123139170304/789829036946882600/presetdefinitions.fr)
-
+## [Doc's Custom Preset by @The Doctor](https://cdn.discordapp.com/attachments/669878123139170304/789829036946882600/presetdefinitions.fr)
 ![DC1](https://media.discordapp.net/attachments/605894042353401867/789832375177314364/DC1.png)
 ![DC2](https://media.discordapp.net/attachments/605894042353401867/789832375039033364/DC2.png)
